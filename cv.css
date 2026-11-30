@@ -219,10 +219,42 @@ footer{
     color:#111;
 }
 
-.light-mode header,
-.light-mode footer,
-.light-mode .card,
+.light-mode header{
+    background: linear-gradient(
+        135deg,
+        #eeeeee,
+        #737676,
+        #a5a9aa
+    );
+}
+.light-mode footer{
+    background:#eeeeee;
+    color:#333133;
+}
+.light-mode .card{
+    background:#eeeeee;
+    color:#333133;
+}
 .light-mode .skills span{
     background:#eeeeee;
-    color:#111;
+    color:#333133;
+}
+.light-mode .logo{
+    color:#333133;
+}
+.light-mode .status{
+    color:#333133;
+}
+.light-mode .h2{
+    background:#eeeeee;
+    color:#333133;
+;
+}
+.light-mode .btn{
+    color:#333133;
+;
+}
+.light-mode .ghost{
+    color:#333133;
+    border-color:#333133;
 }
