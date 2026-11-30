@@ -8,8 +8,6 @@
 
 html{
     scroll-behavior:smooth;
-    background:#107deb;
-    text-rendering:optimizeLegibility;
 }
 
 body{
@@ -20,16 +18,21 @@ body{
 }
 
 header{
-    position:sticky;
+    position:fixed;
     top:0;
-    z-index:1000;
+    left:0;
+    width:100%;
+
     background: linear-gradient(
         135deg,
         #030712,
-        #094146,
-        #0d6471
+        #737676,
+        #a5a9aa
     );
-    border-bottom:1px solid #0f2436;
+
+    transition:opacity 0.4s ease;
+
+    z-index:1000;
 }
 
 nav{
@@ -40,7 +43,7 @@ nav{
 }
 
 .logo{
-    color:rgb(19, 95, 110);
+    color:rgb(221, 232, 234);
 }
 
 nav ul{
@@ -60,11 +63,11 @@ nav a{
 }
 
 nav a:hover{
-    color:#00ffff;
+    color:#b3bdbd;
 }
 
 #themeBtn{
-    background:#00ffff;
+    background:#b3bdbd;
     border:none;
     padding:10px;
     border-radius:5px;
@@ -86,12 +89,13 @@ nav a:hover{
     height:220px;
     object-fit:cover;
     border-radius:50%;
-    border:4px solid #00ffff;
+    border:4px solid #636063;
     margin-bottom:30px;
+    margin-top:80px;
 }
 
 .status{
-    color:#00ffff;
+    color:#787c7c;
     letter-spacing:3px;
     margin-bottom:20px;
 }
@@ -101,7 +105,7 @@ nav a:hover{
 }
 
 .hero h3{
-    color:#00ffff;
+    color:#b3bdbd;
     margin:20px 0;
 }
 
@@ -114,7 +118,7 @@ nav a:hover{
     display:inline-block;
     margin:10px;
     padding:14px 24px;
-    background:#00ffff;
+    background:#b3bdbd;
     text-decoration:none;
     color:black;
     border-radius:5px;
@@ -124,13 +128,13 @@ nav a:hover{
 
 .btn:hover{
     transform:translateY(-3px);
-    box-shadow:0 0 20px #00ffff;
+    box-shadow:0 0 20px #b3bdbd;
 }
 
 .ghost{
     background:transparent;
-    border:2px solid #00ffff;
-    color:#00ffff;
+    border:2px solid #b3bdbd;
+    color:#b3bdbd;
 }
 
 section{
@@ -139,7 +143,7 @@ section{
 
 h2{
     margin-bottom:25px;
-    color:#00ffff;
+    color:#b3bdbd;
 }
 
 .card{

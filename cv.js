@@ -13,4 +13,16 @@ themeBtn.addEventListener("click", () => {
 
 });
 
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+    const scrollPosition = window.scrollY;
+
+    const opacity = Math.max(1 - scrollPosition / 300, 0);
+
+    header.style.opacity = opacity;
+
+});
+
 console.log("Welcome to Mpho's Portfolio!");
