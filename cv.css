@@ -8,7 +8,7 @@
 
 html{
     scroll-behavior:smooth;
-    background:#05140f;
+    background:#107deb;
     text-rendering:optimizeLegibility;
 }
 
@@ -23,7 +23,12 @@ header{
     position:sticky;
     top:0;
     z-index:1000;
-    background:#08101c;
+    background: linear-gradient(
+        135deg,
+        #030712,
+        #094146,
+        #0d6471
+    );
     border-bottom:1px solid #0f2436;
 }
 
@@ -35,7 +40,7 @@ nav{
 }
 
 .logo{
-    color:white;
+    color:rgb(19, 95, 110);
 }
 
 nav ul{
